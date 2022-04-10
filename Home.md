@@ -1,7 +1,7 @@
 # Team Organisation
 
 <p align="center">
-  <img width="800" height="450" src="https://github.com/UGS-CS/2021-TEAM-03/blob/main/wiki_media/Team_organisation.jpg">
+  <img width="800" height="450" src="https://github.com/leongjinghao/Posture-Analysis-Application/blob/main/wiki_media/Team_organisation.jpg">
 </p>
 
 - Leong Jing Hao, 92347160 (WhatsApp & Mobile). 
